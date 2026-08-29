@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   hoursNote: "Mon–Sat, 8:00 AM – 6:00 PM", // TODO: replace with real hours
 
   // TODO: paste real IDs when available — leave blank to keep tracking disabled
-  googleAnalyticsId: "",   // e.g. "G-XXXXXXXXXX"
+  googleAnalyticsId: "",   // e.g. "G-8Q6JRXZ4K6"
   googleTagManagerId: "",  // e.g. "GTM-XXXXXXX"
 
   serviceAreas: [
