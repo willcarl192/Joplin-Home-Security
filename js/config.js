@@ -5,8 +5,8 @@
  */
 window.SITE_CONFIG = {
   businessName: "Joplin Home Security",
-  phoneDisplay: "(417) 555-0142",      // TODO: replace with real number
-  phoneHref: "+14175550142",           // TODO: replace with real number (E.164, no spaces)
+  phoneDisplay: "(417) 208-9820",      // TODO: replace with real number
+  phoneHref: "+14172089820",           // TODO: replace with real number (E.164, no spaces)
   email: "info@joplinhomesecurity.example", // TODO: replace with real email
   addressLine: "Serving Joplin, MO & surrounding communities", // TODO: replace with real address if desired
   hoursNote: "Mon–Sat, 8:00 AM – 6:00 PM", // TODO: replace with real hours
